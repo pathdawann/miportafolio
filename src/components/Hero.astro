@@ -1,0 +1,40 @@
+---
+---
+{/* 1. min-h-screen asegura que ocupe toda la pantalla. flex y justify-center centran todo. pt-20 separa del navbar */}
+<section class="relative min-h-screen flex flex-col justify-center px-6 text-center overflow-hidden pt-20">
+  
+ {/* CAPA DE ONDAS: Adaptable con 3 tamaños distintos (Mobile, Tablet, Desktop) */}
+  <div 
+    class="absolute inset-0 z-0 opacity-60 pointer-events-none bg-[url('/ondasHero.svg')] bg-no-repeat 
+    bg-[length:320%_auto] bg-[position:center_50%] 
+    md:bg-[length:180%_auto] md:bg-[position:center_50%] 
+    lg:bg-[length:100%_auto] lg:bg-[position:center_50%]"
+  ></div>
+
+  {/* Ajusté el resplandor para que se centre verticalmente con el contenido. Le agregué z-0 para que acompañe a las ondas */}
+  <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-200 h-100 bg-purple-600/20 blur-[120px] rounded-full pointer-events-none z-0"></div>
+
+  {/* Reduje el ancho máximo del contenedor de 4xl a 3xl para agrupar mejor el texto */}
+  <div class="relative z-10 max-w-4xl mx-auto">
+    
+    {/* 2. Reducción de texto: de 7xl a 5xl/6xl */}
+    <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 tracking-tight leading-tight">
+      Construyendo interfaces <br class="hidden md:block" /> que <span class="text-purple-600">hablan</span><span class="text-yellow-500">.</span>
+    </h1>
+    
+    {/* Reducción sutil del párrafo para que no pelee con el título */}
+    <p class="text-base md:text-lg text-slate-200 mb-10 max-w-2xl mx-auto">
+      Desarrolladora Frontend & Comunicadora Corporativa. Transformo estrategias complejas en productos digitales rápidos, intuitivos y con propósito.
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="#casos-de-estudio" class="w-full sm:w-auto bg-purple-700 hover:bg-purple-400 text-white px-8 py-3 rounded-lg font-bold transition flex items-center justify-center gap-2">
+        Ver proyectos
+      </a>
+      <a href="/CV-PatriciaMago.pdf" download class="w-full sm:w-auto bg-transparent border border-slate-600 text-slate-300 hover:text-white hover:border-slate-400 px-8 py-3 rounded-lg font-bold transition flex items-center justify-center gap-2">
+        <svg class="w-5 h-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+        Descargar CV
+      </a>
+    </div>
+  </div>
+</section>
