@@ -1,43 +1,43 @@
-# Astro Starter Kit: Minimal
+# Portafolio de Patricia Mago
 
-```sh
-npm create astro@latest -- --template minimal
-```
+Portafolio personal de **Patricia Mago Gil**, desarrolladora frontend especializada en automatización de procesos y operaciones web, con formación en Comunicación Corporativa.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+🔗 **Sitio en vivo:** https://patriciamago.vercel.app
 
-## 🚀 Project Structure
+## Qué contiene
 
-Inside of your Astro project, you'll see the following folders and files:
+- **Hero:** presentación y posicionamiento profesional.
+- **Sobre mí:** perfil, enfoque de trabajo y stack tecnológico.
+- **Casos de estudio:** plataformas y proyectos en producción explicados por problema, solución, rol y stack.
+- **Trayectoria:** recorrido profesional.
+- **Contacto:** vías directas de contacto y descarga del CV.
+
+## Stack
+
+- [Astro](https://astro.build) 6
+- [Tailwind CSS](https://tailwindcss.com) 4 (vía `@tailwindcss/vite`)
+- HTML, CSS, JavaScript y TypeScript
+
+## Estructura
 
 ```text
 /
-├── public/
+├── public/            # CV, favicon e imágenes
 ├── src/
-│   └── pages/
-│       └── index.astro
+│   ├── components/    # Navbar, Hero, SobreMi, CasosEstudio, Trayectoria, Contacto
+│   ├── pages/
+│   │   └── index.astro
+│   └── styles/
 └── package.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Desarrollo local
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+Requiere Node.js 22.12 o superior.
 
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+```sh
+npm install
+npm run dev       # servidor de desarrollo en localhost:4321
+npm run build     # genera el sitio en ./dist/
+npm run preview   # previsualiza el build localmente
+```

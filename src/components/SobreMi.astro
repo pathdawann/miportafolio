@@ -1,63 +1,60 @@
 ---
+const stack = [
+  'HTML5 Semántico',
+  'CSS3',
+  'JavaScript ES6+',
+  'TypeScript',
+  'Astro',
+  'Tailwind CSS v4',
+  'Supabase / PostgreSQL',
+  'APIs REST',
+  'n8n',
+  'Vercel',
+  'Git / GitHub',
+  'WordPress',
+  'Accesibilidad WCAG',
+];
 ---
 <section id="sobre-mi" class="py-32 px-6 bg-[#020617] text-white">
-  {/* Aumentamos el gap y cambiamos a lg:grid-cols-2 para mejor proporción en pantallas grandes */}
   <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-20 items-center">
-    
-    {/* Lado de la Foto: Simplificado y con un tamaño más integrado al diseño */}
     <div class="relative w-full max-w-md mx-auto lg:mx-0 lg:ml-auto">
       <div class="absolute -inset-4 bg-purple-600/10 blur-2xl rounded-full"></div>
       <div class="relative bg-slate-900/50 aspect-square rounded-2xl flex items-center justify-center border border-slate-800 shadow-2xl overflow-hidden">
-        {/* Aquí insertas la imagen */}
-        <img 
-          src="/foto-perfil-patricia.png" 
-          alt="Patricia Mago - Frontend Developer" 
-          class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+        <img
+          src="/foto-perfil-patricia.png"
+          alt="Patricia Mago - Frontend Developer"
+          class="w-full h-full object-cover"
+          loading="lazy"
         />
       </div>
     </div>
 
-    {/* Lado del Texto: Estética limpia y minimalista */}
     <div class="flex flex-col space-y-8">
-      
-      {/* Título limpio, sin la línea gruesa debajo */}
       <h2 class="text-3xl md:text-4xl font-bold tracking-tight flex items-center gap-3">
         <svg class="w-8 h-8 text-yellow-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
         Sobre <span class="text-purple-600">Mí</span>
       </h2>
-      
-      {/* Textos unificados con un color sutil (slate-300) y fuente ligera */}
+
       <div class="space-y-5 text-slate-300 text-lg leading-relaxed">
         <p>
-          ¡Hola! Soy <strong class="font-semibold text-white">Patricia Mago</strong>, licenciada en Comunicación Social y Desarrolladora Web Frontend.
+          ¡Hola! Soy <strong class="font-semibold text-white">Patricia Mago Gil</strong>, desarrolladora frontend y licenciada en Comunicación Social, mención corporativa. Trabajo desde Barcelona, Venezuela, y estoy disponible para proyectos remotos.
         </p>
         <p>
-          Mi experiencia corporativa me enseñó a entender a la audiencia y crear mensajes que conectan. Hoy aplico ese enfoque para transformar ideas en experiencias digitales eficientes a través del código. <strong class="font-semibold text-white">Mi objetivo no solo es construir sitios web, sino crear puentes entre las marcas y sus usuarios.</strong>
+          Diseño, construyo y administro plataformas web y sistemas de gestión en producción, combinando desarrollo end-to-end con automatización de procesos, conciliación financiera y análisis de datos operativos.
+        </p>
+        <p>
+          Mi formación en comunicación me permite traducir requerimientos complejos de negocio en interfaces intuitivas y accesibles. <strong class="font-semibold text-white">No solo construyo sitios web: creo puentes entre las marcas y sus usuarios.</strong>
         </p>
       </div>
 
-      {/* Stack Tecnológico: Intacto, solo con un padding interno (px-4 py-2) sutilmente mayor */}
       <div class="pt-6">
         <h3 class="text-sm font-bold text-slate-500 uppercase tracking-widest mb-5">Stack Tecnológico</h3>
         <div class="flex flex-wrap gap-3">
-          {/* Desarrollo */}
-          <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">HTML</span>
-          <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">CSS</span>
-          <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">JavaScript</span>
-          <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">Astro</span>
-          <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">Tailwind CSS</span>
-          
-          {/* Infraestructura y Datos */}
-          <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">Supabase</span>
-          <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">VPS Hosting</span>
-          <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">Git/GitHub</span>
-
-          {/* Herramientas */}
-          <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">n8n</span>
-          <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">WordPress</span>
+          {stack.map((item) => (
+            <span class="px-4 py-2 bg-purple-950/20 text-purple-300 text-xs font-mono rounded-lg border border-purple-800/50 hover:border-yellow-500 hover:text-yellow-400 transition-colors cursor-default">{item}</span>
+          ))}
         </div>
       </div>
-
     </div>
   </div>
 </section>
