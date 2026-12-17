@@ -1,93 +1,117 @@
 ---
 const casos = [
   {
-    title: 'PupiBikeKids — Plataforma Web y Sistema de Gestión Deportiva',
+    title: 'PupiBikeKids',
+    subtitle: 'Plataforma Web y Sistema de Gestión Deportiva',
     role: 'Desarrolladora Full-Stack & Administradora de Sistemas',
+    domain: 'pupibikekids.com',
+    mark: 'PB',
+    featured: true,
     context: 'Una academia deportiva multi-sede necesitaba gestionar atletas, pagos, mensualidades y comunicaciones en una sola plataforma en producción.',
-    solution: 'Construí un ERP multi-sede con Astro SSR y Supabase: dashboard administrativo con conciliación financiera, portal de autogestión del atleta, actualización automática de la tasa BCV con Cron Jobs y envíos masivos con trazabilidad.',
-    tags: ['Astro SSR', 'Tailwind CSS v4', 'JavaScript', 'Supabase', 'PostgreSQL / RLS', 'Vercel Cron Jobs'],
+    solution: 'ERP multi-sede con Astro SSR y Supabase: dashboard con conciliación financiera, portal del atleta, tasa BCV automática con Cron Jobs y envíos masivos con trazabilidad.',
+    tags: ['Astro SSR', 'Tailwind CSS v4', 'Supabase', 'PostgreSQL / RLS', 'Cron Jobs'],
     link: 'https://pupibikekids.com',
-    btnText: 'Ver plataforma →',
   },
   {
-    title: 'JetBike Lechería — Inscripciones y Gestión de Eventos',
+    title: 'JetBike Lechería',
+    subtitle: 'Inscripciones y Gestión de Eventos',
     role: 'Desarrolladora Web & Administradora de Sistemas',
-    context: 'El Ciclo Rally requería inscripciones, control de cupos y categorías, pagos y administración segura sin depender de un framework pesado.',
-    solution: 'Desarrollé el portal público y el panel administrativo en JavaScript vanilla, con Supabase, funciones RPC atómicas, roles diferenciados, políticas de seguridad HTTP y reportes CSV para conciliación e indumentaria.',
-    tags: ['HTML5', 'CSS3 Modular', 'Vanilla JavaScript', 'Supabase RPC', 'Seguridad Web', 'Vercel'],
+    domain: 'jetbikelecheria.com',
+    mark: 'JB',
+    context: 'El Ciclo Rally requería inscripciones, cupos, categorías, pagos y administración segura sin un framework pesado.',
+    solution: 'Portal y panel en JavaScript vanilla con Supabase, RPC atómicas, roles diferenciados, seguridad HTTP y reportes CSV.',
+    tags: ['Vanilla JavaScript', 'Supabase RPC', 'Seguridad Web', 'Vercel'],
     link: 'https://jetbikelecheria.com',
-    btnText: 'Ver plataforma →',
   },
   {
-    title: 'Laboratorio Biogenes — Catálogo y Cotización Interactiva',
+    title: 'Laboratorio Biogenes',
+    subtitle: 'Catálogo y Cotización Interactiva',
     role: 'Desarrolladora Frontend',
+    domain: 'laboratoriobiogenes.vercel.app',
+    mark: 'LB',
     context: 'Los pacientes necesitaban encontrar exámenes, armar una cotización y resolver solicitudes frecuentes sin fricción.',
-    solution: 'Creé una web multipágina en Astro y TypeScript con buscador por especialidad, carrito de cotización que se envía estructurado por WhatsApp, agenda de tomas a domicilio, solicitud de resultados y cotizaciones B2B.',
-    tags: ['Astro', 'TypeScript', 'Tailwind CSS v4', 'JavaScript', 'SEO Técnico'],
+    solution: 'Web en Astro y TypeScript con buscador por especialidad, cotización estructurada por WhatsApp, tomas a domicilio y flujos B2B.',
+    tags: ['Astro', 'TypeScript', 'Tailwind CSS v4', 'SEO Técnico'],
     link: 'https://laboratoriobiogenes.vercel.app',
-    btnText: 'Ver proyecto →',
   },
   {
-    title: 'Movil Cycle — Operaciones Web para Eventos Deportivos',
-    role: 'Especialista en Operaciones Web y Gestión de Eventos',
-    context: 'Competencias de gran escala como Gran Fondo Beyond, The Elemental Race y el Campeonato Nacional de MTB requieren control exhaustivo de inscripciones, pagos y logística.',
-    solution: 'Administro el sistema transaccional y el ciclo completo del participante, audito pagos multicanal, automatizo confirmaciones y proceso datos para reportes de alcance, demografía, métodos de pago y tallas.',
-    tags: ['WordPress / CRM', 'Data Ops', 'Conciliación Financiera', 'WhatsApp Business', 'Automatización'],
+    title: 'Movil Cycle',
+    subtitle: 'Operaciones Web para Eventos Deportivos',
+    role: 'Especialista en Operaciones Web',
+    domain: 'Gran Fondo Beyond · Elemental Race · MTB',
+    mark: 'MC',
+    context: 'Competencias de gran escala requieren control exhaustivo de inscripciones, pagos, dorsales, kits y logística.',
+    solution: 'Administración transaccional completa, auditoría de pagos multicanal, confirmaciones automatizadas y análisis de datos para decisiones directivas.',
+    tags: ['WordPress / CRM', 'Data Ops', 'Conciliación', 'Automatización'],
     link: '#contacto',
-    btnText: 'Hablemos →',
   },
   {
-    title: 'Ruta Frontend Paso a Paso — Serie Educativa Interactiva',
+    title: 'Ruta Frontend',
+    subtitle: 'Serie Educativa Interactiva Paso a Paso',
     role: 'Proyecto Personal / Open Source',
+    domain: 'hey-aprende-html · css · js',
+    mark: '</>',
     context: 'Aprender HTML, CSS y JavaScript puede sentirse disperso cuando la teoría está separada de la práctica.',
-    solution: 'Creé tres aplicaciones interactivas sin dependencias, con exploradores de código en vivo, calculadora de contraste WCAG, constructor de portafolio, cuestionarios y checklists con progreso guardado en el navegador.',
-    tags: ['HTML5 Semántico', 'CSS3', 'Vanilla JavaScript', 'LocalStorage', 'Accesibilidad WCAG'],
+    solution: 'Tres apps sin dependencias con código en vivo, calculadora de contraste WCAG, constructor de portafolio, cuestionarios y progreso guardado.',
+    tags: ['HTML5', 'CSS3', 'Vanilla JavaScript', 'LocalStorage', 'WCAG'],
     link: 'https://hey-aprende-js.vercel.app',
-    btnText: 'Ver serie →',
   },
 ];
 ---
-<section id="casos-de-estudio" class="py-24 px-6 bg-[#020617]">
-  <div class="max-w-4xl mx-auto">
-    <h2 class="text-3xl font-bold text-white mb-12 flex items-center gap-3">
-      <svg class="w-8 h-8 text-yellow-500" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
-      Casos de <span class="text-purple-600">Estudio</span>
-    </h2>
+<section id="casos-de-estudio" class="relative py-24 px-6 bg-[#020617] overflow-hidden">
+  <div class="absolute top-40 -right-32 w-125 h-125 bg-purple-700/10 blur-[140px] rounded-full pointer-events-none"></div>
+  <div class="relative max-w-6xl mx-auto">
+    <p class="text-xs font-mono uppercase tracking-[0.25em] text-yellow-500">Proyectos en producción</p>
+    <div class="mt-3 flex flex-col md:flex-row md:items-end md:justify-between gap-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-white">Casos de <span class="text-purple-500">Estudio</span></h2>
+      <p class="text-slate-400 max-w-md">Cada proyecto explicado por el problema, la solución y mi rol real en su construcción y operación.</p>
+    </div>
 
-    <div class="space-y-12">
+    <div class="mt-12 grid md:grid-cols-2 gap-6">
       {casos.map((caso) => (
-        <article class="bg-[#0f172a] border border-slate-800 rounded-2xl p-8 hover:border-purple-500 transition-colors duration-300">
-          <div class="flex flex-col md:flex-row justify-between items-start gap-4 mb-6">
-            <div>
-              <h3 class="text-2xl font-bold text-white mb-2">{caso.title}</h3>
-              <span class="text-yellow-400 font-mono text-sm">{caso.role}</span>
-            </div>
-            <a
-              href={caso.link}
-              target={caso.link.startsWith('http') ? '_blank' : undefined}
-              rel={caso.link.startsWith('http') ? 'noopener noreferrer' : undefined}
-              class="text-sm font-bold text-white bg-slate-800 hover:bg-purple-600 px-4 py-2 rounded-lg transition border border-slate-700 hover:border-purple-400 whitespace-nowrap"
-            >
-              {caso.btnText}
-            </a>
-          </div>
-
-          <div class="grid md:grid-cols-2 gap-8 mb-8">
-            <div>
-              <h4 class="text-slate-200 font-bold mb-2">El Problema / Contexto</h4>
-              <p class="text-slate-400 text-sm leading-relaxed">{caso.context}</p>
-            </div>
-            <div>
-              <h4 class="text-slate-200 font-bold mb-2">La Solución / Mi Rol</h4>
-              <p class="text-slate-400 text-sm leading-relaxed">{caso.solution}</p>
+        <article class={`group overflow-hidden rounded-3xl border border-slate-800 bg-slate-950/80 hover:border-purple-500/70 transition duration-300 ${caso.featured ? 'md:col-span-2' : ''}`}>
+          <div class="relative overflow-hidden bg-gradient-to-br from-purple-950 via-[#0f172a] to-[#020617] px-7 py-8">
+            <img src="/ondasHero.webp" alt="" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:opacity-50 group-hover:scale-105 transition duration-500" loading="lazy" />
+            <div class="relative flex items-start justify-between gap-4">
+              <div>
+                <div class="flex items-center gap-2 text-xs font-mono text-slate-300">
+                  <span class="w-2.5 h-2.5 rounded-full bg-red-400/80"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-yellow-400/90"></span>
+                  <span class="w-2.5 h-2.5 rounded-full bg-emerald-400/80"></span>
+                  <span class="ml-2 rounded-md bg-[#020617]/70 px-2.5 py-1">{caso.domain}</span>
+                </div>
+                <h3 class="mt-6 text-3xl font-extrabold text-white">{caso.title}</h3>
+                <p class="mt-1 text-purple-200 font-medium">{caso.subtitle}</p>
+              </div>
+              <span class="shrink-0 inline-flex w-16 h-16 items-center justify-center rounded-2xl border border-yellow-500/40 bg-[#020617]/80 text-xl font-extrabold text-yellow-400 shadow-xl">{caso.mark}</span>
             </div>
           </div>
 
-          <div class="flex flex-wrap gap-2 pt-6 border-t border-slate-800/60">
-            <span class="text-xs text-slate-500 uppercase tracking-wider font-bold mr-2 mt-1">Stack:</span>
-            {caso.tags.map((tag) => (
-              <span class="text-xs font-mono text-white bg-purple-950/30 px-3 py-1 rounded-md border border-purple-900/50">{tag}</span>
-            ))}
+          <div class="p-7">
+            <p class="text-sm font-mono text-yellow-400">{caso.role}</p>
+            <div class={`mt-5 grid gap-6 ${caso.featured ? 'md:grid-cols-2' : ''}`}>
+              <div>
+                <h4 class="text-sm font-bold uppercase tracking-wider text-slate-200">El problema</h4>
+                <p class="mt-2 text-sm leading-relaxed text-slate-400">{caso.context}</p>
+              </div>
+              <div>
+                <h4 class="text-sm font-bold uppercase tracking-wider text-slate-200">La solución</h4>
+                <p class="mt-2 text-sm leading-relaxed text-slate-400">{caso.solution}</p>
+              </div>
+            </div>
+            <div class="mt-6 flex flex-wrap items-center gap-2 border-t border-slate-800 pt-6">
+              {caso.tags.map((tag) => (
+                <span class="text-xs font-mono text-purple-200 bg-purple-950/30 px-3 py-1 rounded-md border border-purple-900/60">{tag}</span>
+              ))}
+              <a
+                href={caso.link}
+                target={caso.link.startsWith('http') ? '_blank' : undefined}
+                rel={caso.link.startsWith('http') ? 'noopener noreferrer' : undefined}
+                class="ml-auto text-sm font-bold text-white bg-slate-800 hover:bg-purple-600 px-4 py-2 rounded-lg transition border border-slate-700 hover:border-purple-400 whitespace-nowrap"
+              >
+                {caso.link.startsWith('http') ? 'Ver proyecto →' : 'Hablemos →'}
+              </a>
+            </div>
           </div>
         </article>
       ))}
